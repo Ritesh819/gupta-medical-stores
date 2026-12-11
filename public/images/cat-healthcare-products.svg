@@ -1,0 +1,78 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF8F3"/>
+      <stop offset="55%" stop-color="#F7FAF8"/>
+      <stop offset="100%" stop-color="#E2F4EB"/>
+    </linearGradient>
+    <linearGradient id="shadowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172B24" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#172B24" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#087A55" flood-opacity="0.12"/>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#172B24" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Soft Studio Surface -->
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <ellipse cx="400" cy="430" rx="310" ry="38" fill="#CBE8D9" fill-opacity="0.35"/>
+  <circle cx="670" cy="100" r="140" fill="#FFFFFF" fill-opacity="0.6"/>
+  <circle cx="130" cy="400" r="120" fill="#D5EFE2" fill-opacity="0.5"/>
+
+  <!-- Digital Blood Pressure Monitor Unit (Center-Left) -->
+  <g filter="url(#softShadow)">
+    <!-- Cuff Armband behind -->
+    <rect x="135" y="155" width="128" height="205" rx="22" fill="#087A55"/>
+    <rect x="148" y="168" width="102" height="179" rx="14" fill="#066042"/>
+    <path d="M263 310 C295 310, 305 290, 315 265" stroke="#CBE8D9" stroke-width="10" stroke-linecap="round" fill="none"/>
+
+    <!-- Monitor Main Body -->
+    <rect x="285" y="118" width="210" height="258" rx="30" fill="#FFFFFF" stroke="#CBE8D9" stroke-width="2"/>
+    <!-- Screen -->
+    <rect x="310" y="145" width="160" height="122" rx="16" fill="#E8F7F0"/>
+    <!-- Stylized Waveform / Reading Bars (No text) -->
+    <path d="M326 218 L348 218 L358 190 L370 236 L383 174 L396 226 L407 208 L452 208" stroke="#087A55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="328" y="162" width="46" height="10" rx="5" fill="#087A55" fill-opacity="0.28"/>
+    <rect x="328" y="179" width="30" height="8" rx="4" fill="#087A55" fill-opacity="0.18"/>
+    <circle cx="442" cy="170" r="9" fill="#087A55"/>
+    <!-- Power Button -->
+    <circle cx="390" cy="316" r="24" fill="#087A55"/>
+    <circle cx="390" cy="316" r="11" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+    <rect x="388.5" y="301" width="3" height="11" rx="1.5" fill="#FFFFFF"/>
+    <!-- Side Indicator Dots -->
+    <circle cx="332" cy="316" r="6" fill="#CBE8D9"/>
+    <circle cx="448" cy="316" r="6" fill="#CBE8D9"/>
+  </g>
+
+  <!-- Sleek Digital Thermometer (Right Diagonal) -->
+  <g transform="translate(555 95) rotate(14)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="46" height="260" rx="23" fill="#FFFFFF" stroke="#CBE8D9" stroke-width="2"/>
+    <!-- Metallic Probe Tip -->
+    <path d="M12 248 L34 248 L27 296 C26.5 301, 19.5 301, 19 296 Z" fill="#B9CFC5"/>
+    <rect x="13" y="242" width="20" height="12" rx="4" fill="#087A55"/>
+    <!-- Display Window -->
+    <rect x="10" y="54" width="26" height="68" rx="8" fill="#E8F7F0"/>
+    <rect x="15" y="70" width="16" height="6" rx="3" fill="#087A55"/>
+    <rect x="15" y="84" width="12" height="5" rx="2.5" fill="#087A55" fill-opacity="0.45"/>
+    <!-- Button -->
+    <circle cx="23" cy="146" r="8" fill="#087A55"/>
+  </g>
+
+  <!-- Compact Pulse Oximeter (Bottom Right) -->
+  <g filter="url(#cardShadow)">
+    <rect x="528" y="275" width="142" height="96" rx="26" fill="#FFFFFF" stroke="#CBE8D9" stroke-width="2"/>
+    <rect x="546" y="293" width="106" height="60" rx="14" fill="#172B24"/>
+    <path d="M562 325 L578 325 L585 308 L594 338 L603 314 L611 325 L636 325" stroke="#5CE1AE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="627" cy="306" r="5" fill="#5CE1AE"/>
+  </g>
+
+  <!-- Subtle Botanical Accent Leaf -->
+  <g opacity="0.85">
+    <path d="M120 112 C138 78, 178 72, 198 88 C184 116, 152 128, 120 112 Z" fill="#087A55" fill-opacity="0.18"/>
+    <path d="M120 112 C148 100, 172 95, 195 89" stroke="#087A55" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
